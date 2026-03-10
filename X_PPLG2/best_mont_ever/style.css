@@ -1,0 +1,59 @@
+body {
+    background-color: #f4f1ee;
+    font-family: 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.journal {
+    background-color: #fffaf3;
+    width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #5a3e36;
+    margin-bottom: 20px;
+}
+
+.month-select {
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    color: #5a3e36;
+}
+
+select {
+    padding: 6px;
+    margin-left: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+h2 {
+    text-align: center;
+    color: #8b5e3c;
+    margin-bottom: 15px;
+}
+
+.journal-entry {
+    background-color: #fff;
+    padding: 20px;
+    border-left: 4px solid #c49a6c;
+    line-height: 1.8;
+    color: #3f2a20;
+}
+
+.footer {
+    text-align: right;
+    margin-top: 20px;
+    font-style: italic;
+    color: #7a5c4a;
+}
